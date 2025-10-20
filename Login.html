@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Credentials</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="login-container">
+    <h2>Rocket Fast Wifi</h2>
+    <form action="$(link-login-only)" method="post">
+      <label for="voucher">Hello! Log in to use the internet hotspot service</label>
+      <div><input name="voucher" type="text" placeholder="Enter voucher" required /></div>
+      <button type="submit">Connect</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <div class="package-container">
+    <h2>Our Packages</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Package</th>
+          <th>Duration</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Normal</td><td>10 hrs</td><td>1,000</td></tr>
+        <tr><td>Basic</td><td>Daily (24 hrs)</td><td>2,000</td></tr>
+        <tr><td>Standard</td><td>Weekly (7 days)</td><td>10,000</td></tr>
+        <tr><td>Premium</td><td>Monthly (30 days)</td><td>30,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
